@@ -1,10 +1,10 @@
 {
-  "updated": 1795932862.162845,
+  "updated": 1795933325.522792,
   "assets": [
     {
-      "ts": 1795932864.604359,
+      "ts": 1795933329.6459193,
       "asset": "EVAA",
-      "price": 1.5896,
+      "price": 1.6026,
       "funding_8h": 0.005,
       "oi_delta_1h": -6.081051790868674,
       "oi_delta_4h": -40.81226400478577,
@@ -13,37 +13,31 @@
       },
       "levels": {
         "floor_zone": [
-          1.42,
-          1.43
+          1.6,
+          1.62
         ],
         "ceiling_zone": [
-          1.46,
-          1.46
+          1.71,
+          1.73
         ],
-        "breakdown_level": 1.4,
-        "breakout_level": 1.49,
+        "breakdown_level": 1.57,
+        "breakout_level": 1.76,
         "targets_down": [
-          0.96,
-          0.49
+          1.14,
+          0.66
         ],
         "targets_up": [
-          1.92,
-          2.4
+          2.1,
+          2.58
         ]
       },
-      "signals": [
-        {
-          "setup": "B",
-          "side": "long",
-          "message": "🟢 ВХОД В ЛОНГ (сетап B — пробой вверх): 4H-свеча закрылась на 1.756, выше 1.49 (объём 3.1× среднего). Стоп $1.481, цели вверх [1.92, 2.4]"
-        }
-      ]
+      "signals": []
     },
     {
-      "ts": 1795932867.0564609,
+      "ts": 1795933332.104939,
       "asset": "WLFI",
-      "price": 0.01743,
-      "funding_8h": -0.041946000000000004,
+      "price": 0.01718,
+      "funding_8h": -0.044435999999999996,
       "oi_delta_1h": -1.4269115380045734,
       "oi_delta_4h": -5.31458893317008,
       "position": {
@@ -71,9 +65,9 @@
       "signals": []
     },
     {
-      "ts": 1795932869.5181112,
+      "ts": 1795933334.5432615,
       "asset": "TAG",
-      "price": 0.000553,
+      "price": 0.0005515,
       "funding_8h": 0.005,
       "oi_delta_1h": 3.909054262283386,
       "oi_delta_4h": 21.259627523814963,
@@ -102,9 +96,9 @@
       "signals": []
     },
     {
-      "ts": 1795932871.9593241,
+      "ts": 1795933336.962327,
       "asset": "BTW",
-      "price": 1.2562,
+      "price": 1.2421,
       "funding_8h": 0.005,
       "oi_delta_1h": -1.746707682878751,
       "oi_delta_4h": 2.7271110109413694,
@@ -132,9 +126,9 @@
       "signals": []
     },
     {
-      "ts": 1795932874.401334,
+      "ts": 1795933339.4121623,
       "asset": "LAB",
-      "price": 0.03476,
+      "price": 0.03496,
       "funding_8h": 0.005,
       "oi_delta_1h": -12.201455479644228,
       "oi_delta_4h": -1.374309850157342,
@@ -163,40 +157,10 @@
       "signals": []
     },
     {
-      "ts": 1795932876.8381865,
-      "asset": "ACE",
-      "price": 0.07935,
-      "funding_8h": -0.251812,
-      "oi_delta_1h": -2.965799293245284,
-      "oi_delta_4h": 5.495352250175145,
-      "position": {
-        "has_position": false
-      },
-      "levels": {
-        "floor_zone": [
-          0.0768,
-          0.0773
-        ],
-        "ceiling_zone": [
-          0.0797,
-          0.0802
-        ],
-        "breakdown_level": 0.0754,
-        "breakout_level": 0.0817,
-        "targets_down": [
-          0.0697
-        ],
-        "targets_up": [
-          0.0892
-        ]
-      },
-      "signals": []
-    },
-    {
-      "ts": 1795932879.285609,
+      "ts": 1795933341.8349037,
       "asset": "ZEC",
-      "price": 727.36,
-      "funding_8h": 0.0036430000000000004,
+      "price": 728.71,
+      "funding_8h": 0.0037679999999999996,
       "oi_delta_1h": 0.8021019455873657,
       "oi_delta_4h": 1.6335623842696774,
       "position": {
@@ -224,10 +188,133 @@
       "signals": []
     },
     {
-      "ts": 1795932881.7247493,
+      "ts": 1795933344.3241029,
+      "asset": "ACE",
+      "price": 0.07964,
+      "funding_8h": -0.24872599999999997,
+      "oi_delta_1h": -2.965799293245284,
+      "oi_delta_4h": 5.495352250175145,
+      "position": {
+        "has_position": false
+      },
+      "levels": {
+        "floor_zone": [
+          0.0768,
+          0.0773
+        ],
+        "ceiling_zone": [
+          0.0797,
+          0.0802
+        ],
+        "breakdown_level": 0.0754,
+        "breakout_level": 0.0817,
+        "targets_down": [
+          0.0697
+        ],
+        "targets_up": [
+          0.0892
+        ]
+      },
+      "signals": []
+    },
+    {
+      "ts": 1795933346.7836032,
+      "asset": "IDOL",
+      "price": 0.020643,
+      "funding_8h": 0.005,
+      "oi_delta_1h": 0.4614244280163353,
+      "oi_delta_4h": 2.754270599506388,
+      "position": {
+        "has_position": false
+      },
+      "levels": {
+        "floor_zone": [
+          0.0203,
+          0.0204
+        ],
+        "ceiling_zone": [
+          0.0208,
+          0.0209
+        ],
+        "breakdown_level": 0.0199,
+        "breakout_level": 0.0213,
+        "targets_down": [
+          0.0182
+        ],
+        "targets_up": [
+          0.0225,
+          0.0244
+        ]
+      },
+      "signals": []
+    },
+    {
+      "ts": 1795933349.4632978,
+      "asset": "MMT",
+      "price": 0.1329,
+      "funding_8h": -0.686874,
+      "oi_delta_1h": -0.010883955563428716,
+      "oi_delta_4h": 5.809116917752601,
+      "position": {
+        "has_position": false
+      },
+      "levels": {
+        "floor_zone": [
+          0.1296,
+          0.13
+        ],
+        "ceiling_zone": [
+          0.1321,
+          0.1325
+        ],
+        "breakdown_level": 0.1271,
+        "breakout_level": 0.135,
+        "targets_down": [
+          0.1162,
+          0.1001
+        ],
+        "targets_up": [
+          0.1482,
+          0.1643
+        ]
+      },
+      "signals": []
+    },
+    {
+      "ts": 1795933351.9427307,
+      "asset": "PARTI",
+      "price": 0.04036,
+      "funding_8h": -0.007376999999999999,
+      "oi_delta_1h": -0.987475209560086,
+      "oi_delta_4h": -0.6573155087897535,
+      "position": {
+        "has_position": false
+      },
+      "levels": {
+        "floor_zone": [
+          0.0402,
+          0.0404
+        ],
+        "ceiling_zone": [
+          0.0414,
+          0.0416
+        ],
+        "breakdown_level": 0.0395,
+        "breakout_level": 0.0424,
+        "targets_down": [
+          0.037
+        ],
+        "targets_up": [
+          0.0455
+        ]
+      },
+      "signals": []
+    },
+    {
+      "ts": 1795933354.3942342,
       "asset": "TRUMP",
-      "price": 0.741,
-      "funding_8h": -0.006279,
+      "price": 0.74,
+      "funding_8h": -0.006546,
       "oi_delta_1h": -1.545187619460202,
       "oi_delta_4h": -2.4577600479562185,
       "position": {
@@ -256,107 +343,45 @@
       "signals": []
     },
     {
-      "ts": 1795932884.1766312,
-      "asset": "IDOL",
-      "price": 0.020625,
-      "funding_8h": 0.005,
-      "oi_delta_1h": 0.4614244280163353,
-      "oi_delta_4h": 2.754270599506388,
+      "ts": 1795933356.8701913,
+      "asset": "BULLA",
+      "price": 0.04569,
+      "funding_8h": 0.097755,
+      "oi_delta_1h": 0.28088419151726435,
+      "oi_delta_4h": -0.6361536094626702,
       "position": {
         "has_position": false
       },
       "levels": {
         "floor_zone": [
-          0.0203,
-          0.0204
+          0.0361,
+          0.0388
         ],
         "ceiling_zone": [
-          0.0208,
-          0.0209
+          0.0527,
+          0.0555
         ],
-        "breakdown_level": 0.0199,
-        "breakout_level": 0.0213,
+        "breakdown_level": 0.0359,
+        "breakout_level": 0.056,
         "targets_down": [
-          0.0187
+          0.0355
         ],
         "targets_up": [
-          0.0227,
-          0.0246
-        ]
-      },
-      "signals": []
-    },
-    {
-      "ts": 1795932886.6125274,
-      "asset": "MMT",
-      "price": 0.1336,
-      "funding_8h": -0.692334,
-      "oi_delta_1h": -0.010883955563428716,
-      "oi_delta_4h": 5.809116917752601,
-      "position": {
-        "has_position": false
-      },
-      "levels": {
-        "floor_zone": [
-          0.1316,
-          0.1356
-        ],
-        "ceiling_zone": [
-          0.156,
-          0.16
-        ],
-        "breakdown_level": 0.1298,
-        "breakout_level": 0.1624,
-        "targets_down": [
-          0.1167,
-          0.1006
-        ],
-        "targets_up": [
-          0.1592
+          0.0559
         ]
       },
       "signals": [
         {
-          "setup": "A",
-          "side": "long",
-          "message": "🟢 ВХОД В ЛОНГ (сетап A — отбой от пола): цена 0.1336 у нижней границы, отбойная 1H-свеча 0.1331→0.1346, фандинг -0.692%. Стоп $0.12941, цели вверх к потолку $0."
+          "setup": "falsifier",
+          "side": "funding",
+          "message": "⚡ ОСТОРОЖНО (не вход, предупреждение): фандинг экстрим +0.098% — лонги перегреты, риск резкого пролива вниз"
         }
       ]
     },
     {
-      "ts": 1795932889.0710592,
-      "asset": "PARTI",
-      "price": 0.04039,
-      "funding_8h": -0.008278,
-      "oi_delta_1h": -0.987475209560086,
-      "oi_delta_4h": -0.6573155087897535,
-      "position": {
-        "has_position": false
-      },
-      "levels": {
-        "floor_zone": [
-          0.0402,
-          0.0404
-        ],
-        "ceiling_zone": [
-          0.0414,
-          0.0416
-        ],
-        "breakdown_level": 0.0395,
-        "breakout_level": 0.0424,
-        "targets_down": [
-          0.037
-        ],
-        "targets_up": [
-          0.0455
-        ]
-      },
-      "signals": []
-    },
-    {
-      "ts": 1795932891.5251932,
+      "ts": 1795933359.315747,
       "asset": "AKE",
-      "price": 0.000996,
+      "price": 0.000993,
       "funding_8h": 0.005,
       "oi_delta_1h": 0.5586924191148038,
       "oi_delta_4h": 1.8445418659132393,
@@ -375,8 +400,8 @@
         "breakdown_level": 0.000851,
         "breakout_level": 0.001035,
         "targets_down": [
-          0.000848,
-          0.000697
+          0.00084,
+          0.000689
         ],
         "targets_up": [
           0.001248
@@ -385,45 +410,9 @@
       "signals": []
     },
     {
-      "ts": 1795932893.9768982,
-      "asset": "BULLA",
-      "price": 0.0453,
-      "funding_8h": 0.094314,
-      "oi_delta_1h": 0.28088419151726435,
-      "oi_delta_4h": -0.6361536094626702,
-      "position": {
-        "has_position": false
-      },
-      "levels": {
-        "floor_zone": [
-          0.0376,
-          0.0404
-        ],
-        "ceiling_zone": [
-          0.055,
-          0.0578
-        ],
-        "breakdown_level": 0.0374,
-        "breakout_level": 0.0584,
-        "targets_down": [
-          0.037
-        ],
-        "targets_up": [
-          0.059
-        ]
-      },
-      "signals": [
-        {
-          "setup": "falsifier",
-          "side": "funding",
-          "message": "⚡ ОСТОРОЖНО (не вход, предупреждение): фандинг экстрим +0.094% — лонги перегреты, риск резкого пролива вниз"
-        }
-      ]
-    },
-    {
-      "ts": 1795932896.4291425,
+      "ts": 1795933361.760988,
       "asset": "ELSA",
-      "price": 0.11221,
+      "price": 0.11141,
       "funding_8h": 0.005,
       "oi_delta_1h": 3.0644520963088744,
       "oi_delta_4h": 7.706132656239677,
@@ -452,10 +441,10 @@
       "signals": []
     },
     {
-      "ts": 1795932898.868303,
+      "ts": 1795933364.2101765,
       "asset": "INIT",
-      "price": 0.08775,
-      "funding_8h": -0.003802,
+      "price": 0.08784,
+      "funding_8h": -0.003136,
       "oi_delta_1h": 0.7862292632408054,
       "oi_delta_4h": 2.9414080077373232,
       "position": {
@@ -484,10 +473,10 @@
       "signals": []
     },
     {
-      "ts": 1795932902.9352865,
+      "ts": 1795933366.6615052,
       "asset": "KAVA",
-      "price": 0.0268,
-      "funding_8h": -0.066741,
+      "price": 0.02682,
+      "funding_8h": -0.06596199999999999,
       "oi_delta_1h": -0.8150586014281168,
       "oi_delta_4h": -1.7706041512697908,
       "position": {
@@ -514,10 +503,10 @@
       "signals": []
     },
     {
-      "ts": 1795932905.3975122,
+      "ts": 1795933369.1460402,
       "asset": "OP",
-      "price": 0.0681,
-      "funding_8h": -0.005946,
+      "price": 0.06791,
+      "funding_8h": -0.006638,
       "oi_delta_1h": 0.5788088763380825,
       "oi_delta_4h": 2.40565082829799,
       "position": {
@@ -545,10 +534,10 @@
       "signals": []
     },
     {
-      "ts": 1795932908.2417316,
+      "ts": 1795933371.5792115,
       "asset": "WCT",
-      "price": 0.02663,
-      "funding_8h": -0.192368,
+      "price": 0.02662,
+      "funding_8h": -0.193186,
       "oi_delta_1h": -6.249755532721722,
       "oi_delta_4h": -6.794323590975644,
       "position": {
@@ -575,9 +564,9 @@
       "signals": []
     },
     {
-      "ts": 1795932911.7903552,
+      "ts": 1795933374.0776992,
       "asset": "PORTAL",
-      "price": 0.01557,
+      "price": 0.01529,
       "funding_8h": 0.005,
       "oi_delta_1h": -1.602501954541132,
       "oi_delta_4h": 0.7165522476911522,
@@ -587,30 +576,129 @@
       "levels": {
         "floor_zone": [
           0.0143,
-          0.015
+          0.0149
         ],
         "ceiling_zone": [
-          0.0185,
-          0.0191
+          0.018,
+          0.0187
         ],
         "breakdown_level": 0.0142,
-        "breakout_level": 0.0194,
+        "breakout_level": 0.0189,
         "targets_down": [
-          0.009,
-          0.0021
+          0.0086,
+          0.0017
         ],
         "targets_up": [
-          0.0227,
-          0.0296
+          0.0223,
+          0.0292
         ]
       },
       "signals": []
     },
     {
-      "ts": 1795932914.2567053,
+      "ts": 1795933376.5420763,
+      "asset": "THE",
+      "price": 0.03265,
+      "funding_8h": -0.330263,
+      "oi_delta_1h": 5.3623316488564425,
+      "oi_delta_4h": -2.039300423361625,
+      "position": {
+        "has_position": false
+      },
+      "levels": {
+        "floor_zone": [
+          0.0321,
+          0.0322
+        ],
+        "ceiling_zone": [
+          0.0329,
+          0.033
+        ],
+        "breakdown_level": 0.0314,
+        "breakout_level": 0.0337,
+        "targets_down": [
+          0.0287
+        ],
+        "targets_up": [
+          0.0362,
+          0.0397
+        ]
+      },
+      "signals": [
+        {
+          "setup": "falsifier",
+          "side": "oi",
+          "message": "⚡ ОСТОРОЖНО (не вход): OI↑ + цена↑ = набор лонгов, перегрев — риск флеша ВНИЗ (для лонга) (+5.4% OI/1ч)"
+        }
+      ]
+    },
+    {
+      "ts": 1795933380.1027243,
+      "asset": "BLUR",
+      "price": 0.005558,
+      "funding_8h": -0.275078,
+      "oi_delta_1h": 1.1444578007671529,
+      "oi_delta_4h": -0.7485397361914483,
+      "position": {
+        "has_position": false
+      },
+      "levels": {
+        "floor_zone": [
+          0.005452,
+          0.00548
+        ],
+        "ceiling_zone": [
+          0.005618,
+          0.005645
+        ],
+        "breakdown_level": 0.005348,
+        "breakout_level": 0.005753,
+        "targets_down": [
+          0.004572,
+          0.003574
+        ],
+        "targets_up": [
+          0.006566,
+          0.007564
+        ]
+      },
+      "signals": []
+    },
+    {
+      "ts": 1795933382.5617971,
+      "asset": "LISTA",
+      "price": 0.10033,
+      "funding_8h": 0.005,
+      "oi_delta_1h": 0.223260862198706,
+      "oi_delta_4h": 2.1403989630479625,
+      "position": {
+        "has_position": false
+      },
+      "levels": {
+        "floor_zone": [
+          0.0927,
+          0.0944
+        ],
+        "ceiling_zone": [
+          0.1032,
+          0.1049
+        ],
+        "breakdown_level": 0.0911,
+        "breakout_level": 0.1067,
+        "targets_down": [
+          0.0853
+        ],
+        "targets_up": [
+          0.1196
+        ]
+      },
+      "signals": []
+    },
+    {
+      "ts": 1795933386.1270394,
       "asset": "BLESS",
-      "price": 0.013452,
-      "funding_8h": 0.017582,
+      "price": 0.01351,
+      "funding_8h": 0.01871,
       "oi_delta_1h": -1.8752316954657036,
       "oi_delta_4h": -4.883039072865683,
       "position": {
@@ -638,110 +726,10 @@
       "signals": []
     },
     {
-      "ts": 1795932916.7077749,
-      "asset": "THE",
-      "price": 0.03251,
-      "funding_8h": -0.319202,
-      "oi_delta_1h": 5.3623316488564425,
-      "oi_delta_4h": -2.039300423361625,
-      "position": {
-        "has_position": false
-      },
-      "levels": {
-        "floor_zone": [
-          0.0309,
-          0.0311
-        ],
-        "ceiling_zone": [
-          0.032,
-          0.0321
-        ],
-        "breakdown_level": 0.0304,
-        "breakout_level": 0.0327,
-        "targets_down": [
-          0.0275
-        ],
-        "targets_up": [
-          0.0345,
-          0.038
-        ]
-      },
-      "signals": [
-        {
-          "setup": "falsifier",
-          "side": "oi",
-          "message": "⚡ ОСТОРОЖНО (не вход): OI↑ + цена↑ = набор лонгов, перегрев — риск флеша ВНИЗ (для лонга) (+5.4% OI/1ч)"
-        }
-      ]
-    },
-    {
-      "ts": 1795932919.1517148,
-      "asset": "BLUR",
-      "price": 0.005575,
-      "funding_8h": -0.274443,
-      "oi_delta_1h": 1.1444578007671529,
-      "oi_delta_4h": -0.7485397361914483,
-      "position": {
-        "has_position": false
-      },
-      "levels": {
-        "floor_zone": [
-          0.005499,
-          0.005519
-        ],
-        "ceiling_zone": [
-          0.005624,
-          0.005644
-        ],
-        "breakdown_level": 0.005393,
-        "breakout_level": 0.005753,
-        "targets_down": [
-          0.004618,
-          0.00362
-        ],
-        "targets_up": [
-          0.006612,
-          0.00761
-        ]
-      },
-      "signals": []
-    },
-    {
-      "ts": 1795932921.9190128,
-      "asset": "LISTA",
-      "price": 0.10014,
-      "funding_8h": 0.005,
-      "oi_delta_1h": 0.223260862198706,
-      "oi_delta_4h": 2.1403989630479625,
-      "position": {
-        "has_position": false
-      },
-      "levels": {
-        "floor_zone": [
-          0.0927,
-          0.0944
-        ],
-        "ceiling_zone": [
-          0.1032,
-          0.1049
-        ],
-        "breakdown_level": 0.0911,
-        "breakout_level": 0.1067,
-        "targets_down": [
-          0.0853
-        ],
-        "targets_up": [
-          0.108,
-          0.1196
-        ]
-      },
-      "signals": []
-    },
-    {
-      "ts": 1795932924.3331623,
+      "ts": 1795933388.5760894,
       "asset": "TLM",
-      "price": 0.000909,
-      "funding_8h": -0.019091999999999998,
+      "price": 0.000907,
+      "funding_8h": -0.021153,
       "oi_delta_1h": -1.2868384339688423,
       "oi_delta_4h": -5.620940195015362,
       "position": {
@@ -749,29 +737,29 @@
       },
       "levels": {
         "floor_zone": [
-          0.000907,
-          0.00091
+          0.000882,
+          0.000886
         ],
         "ceiling_zone": [
-          0.000925,
-          0.000928
+          0.000905,
+          0.000908
         ],
-        "breakdown_level": 0.000889,
-        "breakout_level": 0.000946,
+        "breakdown_level": 0.000865,
+        "breakout_level": 0.000926,
         "targets_down": [
           0.000845
         ],
         "targets_up": [
-          0.000971,
-          0.001028
+          0.000964,
+          0.001022
         ]
       },
       "signals": []
     },
     {
-      "ts": 1795932926.764761,
+      "ts": 1795933392.1589656,
       "asset": "XMR",
-      "price": 421.9,
+      "price": 422.53,
       "funding_8h": 0.01,
       "oi_delta_1h": 0.2014848787707652,
       "oi_delta_4h": -2.797815432913427,
@@ -800,10 +788,10 @@
       "signals": []
     },
     {
-      "ts": 1795932929.2068422,
+      "ts": 1795933394.6239684,
       "asset": "CFG",
-      "price": 0.0617,
-      "funding_8h": -0.543041,
+      "price": 0.06195,
+      "funding_8h": -0.548729,
       "oi_delta_1h": -2.6947754165522837,
       "oi_delta_4h": -15.500107321030363,
       "position": {
@@ -830,9 +818,9 @@
       "signals": []
     },
     {
-      "ts": 1795932931.6573286,
+      "ts": 1795933397.0850444,
       "asset": "HYPE",
-      "price": 63.25,
+      "price": 63.235,
       "funding_8h": 0.005,
       "oi_delta_1h": 1.5933067007215516,
       "oi_delta_4h": 1.7117942151721335,
@@ -863,15 +851,15 @@
         {
           "setup": "A",
           "side": "long",
-          "message": "🟢 ВХОД В ЛОНГ (сетап A — отбой от пола): цена 63.25 у нижней границы, бид-стена $387,168 @ 63.048, фандинг 0.005%. Стоп $61.744, цели вверх к потолку $64.73–65"
+          "message": "🟢 ВХОД В ЛОНГ (сетап A — отбой от пола): цена 63.235 у нижней границы, бид-стена $366,726 @ 63.037, фандинг 0.005%. Стоп $61.744, цели вверх к потолку $64.73–65"
         }
       ]
     },
     {
-      "ts": 1795932934.1100671,
+      "ts": 1795933399.5588508,
       "asset": "1000PEPE",
-      "price": 0.0033516,
-      "funding_8h": -0.061238,
+      "price": 0.0033518,
+      "funding_8h": -0.061552,
       "oi_delta_1h": 0.8401704912559778,
       "oi_delta_4h": -0.2495694876964709,
       "position": {
@@ -899,10 +887,10 @@
       "signals": []
     },
     {
-      "ts": 1795932936.5424535,
+      "ts": 1795933402.0037334,
       "asset": "PIEVERSE",
-      "price": 3.7349,
-      "funding_8h": 0.020641,
+      "price": 3.7199,
+      "funding_8h": 0.020083,
       "oi_delta_1h": -0.7028208666025518,
       "oi_delta_4h": -3.798977887042608,
       "position": {
@@ -929,10 +917,10 @@
       "signals": []
     },
     {
-      "ts": 1795932938.9757934,
+      "ts": 1795933404.465623,
       "asset": "NIGHT",
-      "price": 0.05543,
-      "funding_8h": -0.013936999999999998,
+      "price": 0.05548,
+      "funding_8h": -0.012960000000000001,
       "oi_delta_1h": -1.6977507944727763,
       "oi_delta_4h": 6.653688734667336,
       "position": {
