@@ -1,54 +1,49 @@
 {
-  "ts": 1796317025.8229244,
-  "time_utc": "2026-12-03 16:57:05",
+  "ts": 1796317448.2090645,
+  "time_utc": "2026-12-03 17:04:08",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 893.96,
-  "funding_8h": 0.002886,
-  "oi_usd": 452181176.5256249,
-  "oi_delta_1h": 5.392256012348655,
-  "oi_delta_4h": 28.390631024071595,
+  "price": 881.14,
+  "funding_8h": 0.003065,
+  "oi_usd": 461847961.7545,
+  "oi_delta_1h": 2.1378123926234,
+  "oi_delta_4h": 29.975891180510285,
   "last_4h_close": 885.37,
-  "last_1h_open": 854.77,
-  "last_1h_close": 885.37,
+  "last_1h_open": 885.34,
+  "last_1h_close": 889.81,
   "walls": [
     {
-      "price": 887.97,
-      "usd": 761867.6043600001,
+      "price": 875.58,
+      "usd": 833412.0672,
       "side": "bid"
     },
     {
-      "price": 885.0,
-      "usd": 346994.34,
+      "price": 875.0,
+      "usd": 1011350.375,
       "side": "bid"
     },
     {
-      "price": 884.76,
-      "usd": 835017.02328,
+      "price": 866.2,
+      "usd": 899304.4316000001,
       "side": "bid"
     },
     {
-      "price": 881.2,
-      "usd": 914828.3544000001,
-      "side": "bid"
-    },
-    {
-      "price": 899.62,
-      "usd": 775159.37224,
+      "price": 885.63,
+      "usd": 786775.9794,
       "side": "ask"
     },
     {
-      "price": 901.77,
-      "usd": 773700.6246,
+      "price": 887.93,
+      "usd": 846568.44474,
       "side": "ask"
     },
     {
-      "price": 907.58,
-      "usd": 942262.26212,
+      "price": 894.5,
+      "usd": 950742.5819999999,
       "side": "ask"
     }
   ],
@@ -56,13 +51,5 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": [
-    {
-      "setup": "falsifier",
-      "side": "oi",
-      "level": 5.392256012348655,
-      "message": "⚡ ОСТОРОЖНО (не вход): OI↑ + цена↑ = набор лонгов, перегрев — риск флеша ВНИЗ (для лонга) (+5.4% OI/1ч)",
-      "confirmed": true
-    }
-  ]
+  "signals": []
 }
