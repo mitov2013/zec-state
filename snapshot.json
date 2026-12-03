@@ -1,74 +1,64 @@
 {
-  "ts": 1796324362.1606858,
-  "time_utc": "2026-12-03 18:59:22",
+  "ts": 1796324827.9232075,
+  "time_utc": "2026-12-03 19:07:07",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 924.18,
-  "funding_8h": 0.007498,
-  "oi_usd": 450261141.63333,
-  "oi_delta_1h": -2.5087953354071697,
-  "oi_delta_4h": 18.819684556908832,
+  "price": 936.34,
+  "funding_8h": 0.0071849999999999995,
+  "oi_usd": 474630907.64817,
+  "oi_delta_1h": 5.412362685005031,
+  "oi_delta_4h": 10.624733463213055,
   "last_4h_close": 885.37,
-  "last_1h_open": 889.81,
-  "last_1h_close": 877.75,
+  "last_1h_open": 877.74,
+  "last_1h_close": 921.24,
   "walls": [
     {
-      "price": 915.04,
-      "usd": 813487.9457599999,
+      "price": 929.08,
+      "usd": 738225.59916,
       "side": "bid"
     },
     {
-      "price": 914.13,
-      "usd": 417846.08061,
+      "price": 927.44,
+      "usd": 335640.536,
       "side": "bid"
     },
     {
-      "price": 913.86,
-      "usd": 826015.2075,
+      "price": 926.74,
+      "usd": 813381.1632,
       "side": "bid"
     },
     {
-      "price": 911.05,
-      "usd": 893854.8422999999,
-      "side": "bid"
-    },
-    {
-      "price": 925.0,
-      "usd": 306215.7,
-      "side": "ask"
-    },
-    {
-      "price": 929.85,
-      "usd": 751498.26105,
-      "side": "ask"
-    },
-    {
-      "price": 932.32,
-      "usd": 452227.40992,
-      "side": "ask"
-    },
-    {
-      "price": 932.52,
-      "usd": 757415.12448,
-      "side": "ask"
-    },
-    {
-      "price": 937.0,
-      "usd": 579084.74,
-      "side": "ask"
-    },
-    {
-      "price": 937.28,
-      "usd": 915133.9481599999,
+      "price": 938.0,
+      "usd": 824095.846,
       "side": "ask"
     },
     {
       "price": 940.0,
-      "usd": 786033.64,
+      "usd": 339074.92000000004,
+      "side": "ask"
+    },
+    {
+      "price": 941.37,
+      "usd": 771301.1544300001,
+      "side": "ask"
+    },
+    {
+      "price": 945.0,
+      "usd": 640889.55,
+      "side": "ask"
+    },
+    {
+      "price": 945.37,
+      "usd": 841359.44723,
+      "side": "ask"
+    },
+    {
+      "price": 950.0,
+      "usd": 575915.65,
       "side": "ask"
     }
   ],
@@ -76,5 +66,13 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": []
+  "signals": [
+    {
+      "setup": "falsifier",
+      "side": "oi",
+      "level": 5.412362685005031,
+      "message": "⚡ ОСТОРОЖНО (не вход): OI↑ + цена↑ = набор лонгов, перегрев — риск флеша ВНИЗ (для лонга) (+5.4% OI/1ч)",
+      "confirmed": true
+    }
+  ]
 }
