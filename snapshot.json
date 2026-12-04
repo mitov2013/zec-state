@@ -1,49 +1,44 @@
 {
-  "ts": 1796381770.7459812,
-  "time_utc": "2026-12-04 10:56:10",
+  "ts": 1796382086.4259226,
+  "time_utc": "2026-12-04 11:01:26",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 920.59,
+  "price": 907.56,
   "funding_8h": 0.01,
   "oi_usd": 467009298.49311,
   "oi_delta_1h": 1.2788881946499462,
   "oi_delta_4h": -0.5602371167772706,
   "last_4h_close": 906.95,
-  "last_1h_open": 887.34,
-  "last_1h_close": 907.0,
+  "last_1h_open": 907.0,
+  "last_1h_close": 918.33,
   "walls": [
     {
-      "price": 915.91,
-      "usd": 761961.09947,
+      "price": 901.94,
+      "usd": 763645.5398,
       "side": "bid"
     },
     {
-      "price": 913.72,
-      "usd": 764570.7432400001,
+      "price": 899.64,
+      "usd": 828551.34684,
       "side": "bid"
     },
     {
-      "price": 910.0,
-      "usd": 517188.49000000005,
-      "side": "bid"
-    },
-    {
-      "price": 926.85,
-      "usd": 771352.3755000001,
+      "price": 913.39,
+      "usd": 773843.18919,
       "side": "ask"
     },
     {
-      "price": 930.47,
-      "usd": 823663.20964,
+      "price": 918.11,
+      "usd": 855075.32173,
       "side": "ask"
     },
     {
-      "price": 934.43,
-      "usd": 1014683.5205499999,
+      "price": 923.57,
+      "usd": 949698.71887,
       "side": "ask"
     }
   ],
@@ -51,5 +46,13 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": []
+  "signals": [
+    {
+      "setup": "C",
+      "side": "short",
+      "level": 911,
+      "message": "🟡 Слом 911.00 БЕЗ ОБЪЁМА (4H-закрытие 906.95, объём 1.2× < 1.5×) — жди подтверждения, НЕ вход.",
+      "confirmed": false
+    }
+  ]
 }
