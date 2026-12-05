@@ -1,49 +1,49 @@
 {
-  "ts": 1796482261.14432,
-  "time_utc": "2026-12-05 14:51:01",
+  "ts": 1796483161.2370725,
+  "time_utc": "2026-12-05 15:06:01",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 799.2,
+  "price": 791.44,
   "funding_8h": 0.01,
-  "oi_usd": 374385155.99632,
-  "oi_delta_1h": 5.667192925184934,
-  "oi_delta_4h": -1.4317787413058358,
+  "oi_usd": 370603561.5000462,
+  "oi_delta_1h": -1.0100813121744032,
+  "oi_delta_4h": -2.825653974601864,
   "last_4h_close": 803.32,
-  "last_1h_open": 756.08,
-  "last_1h_close": 801.99,
+  "last_1h_open": 801.99,
+  "last_1h_close": 795.14,
   "walls": [
     {
-      "price": 793.63,
-      "usd": 533093.17545,
+      "price": 783.19,
+      "usd": 587593.77983,
       "side": "bid"
     },
     {
-      "price": 791.35,
-      "usd": 612006.3495,
+      "price": 782.9,
+      "usd": 300422.217,
       "side": "bid"
     },
     {
-      "price": 786.8,
-      "usd": 669342.562,
+      "price": 778.97,
+      "usd": 639495.4215,
       "side": "bid"
     },
     {
-      "price": 805.26,
-      "usd": 540899.58408,
+      "price": 796.55,
+      "usd": 534666.6634,
       "side": "ask"
     },
     {
-      "price": 807.54,
-      "usd": 567757.95534,
+      "price": 798.52,
+      "usd": 544737.56768,
       "side": "ask"
     },
     {
-      "price": 812.86,
-      "usd": 658940.08184,
+      "price": 804.98,
+      "usd": 656312.2687,
       "side": "ask"
     }
   ],
@@ -51,13 +51,5 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": [
-    {
-      "setup": "falsifier",
-      "side": "oi",
-      "level": 5.667192925184934,
-      "message": "⚡ ОСТОРОЖНО (не вход): OI↑ + цена↑ = набор лонгов, перегрев — риск флеша ВНИЗ (для лонга) (+5.7% OI/1ч)",
-      "confirmed": true
-    }
-  ]
+  "signals": []
 }
