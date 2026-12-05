@@ -1,59 +1,54 @@
 {
-  "ts": 1796489384.2323232,
-  "time_utc": "2026-12-05 16:49:44",
+  "ts": 1796490365.3704693,
+  "time_utc": "2026-12-05 17:06:05",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 785.47,
+  "price": 804.51,
   "funding_8h": 0.01,
-  "oi_usd": 360097702.0845253,
-  "oi_delta_1h": -2.8347972083694066,
-  "oi_delta_4h": -3.1125341085340983,
+  "oi_usd": 388586889.89774,
+  "oi_delta_1h": 7.911516138063966,
+  "oi_delta_4h": 9.67551786007695,
   "last_4h_close": 773.47,
-  "last_1h_open": 795.09,
-  "last_1h_close": 773.47,
+  "last_1h_open": 773.47,
+  "last_1h_close": 804.26,
   "walls": [
     {
-      "price": 780.89,
-      "usd": 542726.3589,
+      "price": 800.06,
+      "usd": 543897.58926,
       "side": "bid"
     },
     {
-      "price": 777.22,
-      "usd": 594676.67026,
+      "price": 798.15,
+      "usd": 388233.72854999994,
       "side": "bid"
     },
     {
-      "price": 773.12,
-      "usd": 650163.76832,
+      "price": 795.93,
+      "usd": 587645.46609,
       "side": "bid"
     },
     {
-      "price": 788.92,
-      "usd": 307351.3982,
+      "price": 792.43,
+      "usd": 644457.96124,
+      "side": "bid"
+    },
+    {
+      "price": 811.87,
+      "usd": 539516.8423199999,
       "side": "ask"
     },
     {
-      "price": 789.9,
-      "usd": 316373.1177,
+      "price": 813.98,
+      "usd": 608695.87196,
       "side": "ask"
     },
     {
-      "price": 791.31,
-      "usd": 550891.03056,
-      "side": "ask"
-    },
-    {
-      "price": 793.9,
-      "usd": 609964.4846,
-      "side": "ask"
-    },
-    {
-      "price": 798.95,
-      "usd": 672433.0717,
+      "price": 818.63,
+      "usd": 657287.0319299999,
       "side": "ask"
     }
   ],
@@ -61,5 +56,13 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": []
+  "signals": [
+    {
+      "setup": "falsifier",
+      "side": "oi",
+      "level": 7.911516138063966,
+      "message": "⚡ ОСТОРОЖНО (не вход): OI↑ + цена↑ = набор лонгов, перегрев — риск флеша ВНИЗ (для лонга) (+7.9% OI/1ч)",
+      "confirmed": true
+    }
+  ]
 }
