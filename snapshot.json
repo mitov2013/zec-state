@@ -1,54 +1,54 @@
 {
-  "ts": 1796464533.472661,
-  "time_utc": "2026-12-05 09:55:33",
+  "ts": 1796465355.6316538,
+  "time_utc": "2026-12-05 10:09:15",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 808.75,
-  "funding_8h": 0.003264,
-  "oi_usd": 391335403.03242,
-  "oi_delta_1h": -2.014156676743299,
-  "oi_delta_4h": -0.6386072453079634,
+  "price": 814.52,
+  "funding_8h": 0.004135,
+  "oi_usd": 379823386.49871653,
+  "oi_delta_1h": -2.9417263157122893,
+  "oi_delta_4h": -3.019120357768002,
   "last_4h_close": 843.75,
-  "last_1h_open": 843.72,
-  "last_1h_close": 827.77,
+  "last_1h_open": 827.8,
+  "last_1h_close": 806.44,
   "walls": [
     {
-      "price": 803.43,
-      "usd": 537606.34677,
+      "price": 808.26,
+      "usd": 539904.74784,
       "side": "bid"
     },
     {
-      "price": 801.29,
-      "usd": 527104.5878,
+      "price": 807.31,
+      "usd": 820272.1693599999,
       "side": "bid"
     },
     {
-      "price": 800.0,
-      "usd": 694254.4,
+      "price": 803.39,
+      "usd": 598758.5331,
       "side": "bid"
     },
     {
-      "price": 815.51,
-      "usd": 586038.53416,
+      "price": 816.63,
+      "usd": 351134.5674,
       "side": "ask"
     },
     {
-      "price": 816.2,
-      "usd": 339466.5582,
+      "price": 820.57,
+      "usd": 550851.10271,
       "side": "ask"
     },
     {
-      "price": 816.62,
-      "usd": 594797.4263,
+      "price": 822.96,
+      "usd": 605098.62216,
       "side": "ask"
     },
     {
-      "price": 819.83,
-      "usd": 663695.01616,
+      "price": 828.47,
+      "usd": 669633.2461900001,
       "side": "ask"
     }
   ],
@@ -56,13 +56,5 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": [
-    {
-      "setup": "D",
-      "side": "short",
-      "level": 809,
-      "message": "🔴 ВХОД В ШОРТ (сетап D — отбой от потолка): цена 808.75 у верхней границы, отбойная 1H-свеча, фандинг 0.003%. Стоп $813.85, цель вниз $800.00",
-      "confirmed": true
-    }
-  ]
+  "signals": []
 }
