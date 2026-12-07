@@ -1,64 +1,44 @@
 {
-  "ts": 1796626705.8689003,
-  "time_utc": "2026-12-07 06:58:25",
+  "ts": 1796627116.1812308,
+  "time_utc": "2026-12-07 07:05:16",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 787.26,
-  "funding_8h": 0.00205,
-  "oi_usd": 375305435.13708,
-  "oi_delta_1h": -0.8157965443483817,
-  "oi_delta_4h": -0.7572046886302942,
+  "price": 796.2,
+  "funding_8h": 0.002318,
+  "oi_usd": 379480232.23814845,
+  "oi_delta_1h": 1.112373205984506,
+  "oi_delta_4h": 0.35151746493987657,
   "last_4h_close": 802.75,
-  "last_1h_open": 799.12,
-  "last_1h_close": 786.0,
+  "last_1h_open": 786.01,
+  "last_1h_close": 790.1,
   "walls": [
     {
-      "price": 782.21,
-      "usd": 726784.1638200001,
+      "price": 791.57,
+      "usd": 744732.01153,
       "side": "bid"
     },
     {
-      "price": 780.55,
-      "usd": 816371.0006,
+      "price": 787.53,
+      "usd": 815039.21043,
       "side": "bid"
     },
     {
-      "price": 780.0,
-      "usd": 1037160.54,
-      "side": "bid"
-    },
-    {
-      "price": 779.4,
-      "usd": 314023.3776,
-      "side": "bid"
-    },
-    {
-      "price": 775.43,
-      "usd": 899649.23342,
-      "side": "bid"
-    },
-    {
-      "price": 788.39,
-      "usd": 371240.23676,
+      "price": 796.27,
+      "usd": 499297.12214999995,
       "side": "ask"
     },
     {
-      "price": 791.6,
-      "usd": 736010.6816,
+      "price": 800.6,
+      "usd": 761240.1022,
       "side": "ask"
     },
     {
-      "price": 794.14,
-      "usd": 811633.31592,
-      "side": "ask"
-    },
-    {
-      "price": 798.98,
-      "usd": 919204.11856,
+      "price": 802.71,
+      "usd": 762803.27235,
       "side": "ask"
     }
   ],
@@ -66,13 +46,5 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": [
-    {
-      "setup": "D",
-      "side": "short",
-      "level": 789,
-      "message": "🔴 ВХОД В ШОРТ (сетап D — отбой от потолка): цена 787.26 у верхней границы, отбойная 1H-свеча, фандинг 0.002%. Стоп $793.73, цель вниз $776.00",
-      "confirmed": true
-    }
-  ]
+  "signals": []
 }
