@@ -1,21 +1,27 @@
 {
-  "ts": 1796621200.8841262,
-  "time_utc": "2026-12-07 05:26:40",
+  "ts": 1796621643.73158,
+  "time_utc": "2026-12-07 05:34:03",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 804.67,
-  "funding_8h": 0.003293,
+  "price": 798.54,
+  "funding_8h": 0.003251,
   "oi_usd": 378392346.8265699,
   "oi_delta_1h": -0.36532893646930686,
   "oi_delta_4h": -0.5091968196019183,
   "last_4h_close": 802.75,
   "last_1h_open": 802.73,
   "last_1h_close": 799.11,
-  "walls": [],
+  "walls": [
+    {
+      "price": 790.0,
+      "usd": 358365.33,
+      "side": "bid"
+    }
+  ],
   "agg_oi_usd": null,
   "agg_funding_8h": null,
   "long_short_ratio": null,
