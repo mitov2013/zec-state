@@ -1,49 +1,44 @@
 {
-  "ts": 1797350059.7957666,
-  "time_utc": "2026-12-15 15:54:19",
+  "ts": 1797350535.7149653,
+  "time_utc": "2026-12-15 16:02:15",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 613.16,
+  "price": 608.88,
   "funding_8h": 0.01,
   "oi_usd": 292189669.04274,
   "oi_delta_1h": -1.1877524501490526,
   "oi_delta_4h": -1.7311958311336375,
-  "last_4h_close": 626.46,
-  "last_1h_open": 627.03,
-  "last_1h_close": 620.17,
+  "last_4h_close": 611.98,
+  "last_1h_open": 620.15,
+  "last_1h_close": 611.98,
   "walls": [
     {
-      "price": 609.3,
-      "usd": 744036.9462,
+      "price": 604.25,
+      "usd": 817556.89675,
       "side": "bid"
     },
     {
-      "price": 607.3,
-      "usd": 816358.1665999999,
+      "price": 601.91,
+      "usd": 895802.78997,
       "side": "bid"
     },
     {
-      "price": 603.78,
-      "usd": 926094.66984,
+      "price": 598.11,
+      "usd": 982112.1708600001,
       "side": "bid"
     },
     {
-      "price": 616.9,
-      "usd": 761941.2097,
+      "price": 613.59,
+      "usd": 829357.08273,
       "side": "ask"
     },
     {
-      "price": 618.44,
-      "usd": 827627.3300000001,
-      "side": "ask"
-    },
-    {
-      "price": 622.45,
-      "usd": 906674.3639000001,
+      "price": 615.24,
+      "usd": 831402.11304,
       "side": "ask"
     }
   ],
@@ -51,5 +46,13 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": []
+  "signals": [
+    {
+      "setup": "A",
+      "side": "long",
+      "level": 604,
+      "message": "🟢 ВХОД В ЛОНГ (сетап A — отбой от пола): цена 608.88 у нижней границы, бид-стена $817,557 @ 604.25, фандинг 0.010%. Стоп $591.22, цели вверх к потолку $656.00–664.00",
+      "confirmed": true
+    }
+  ]
 }
