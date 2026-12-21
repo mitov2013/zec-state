@@ -1,24 +1,24 @@
 {
-  "ts": 1797828962.250834,
-  "time_utc": "2026-12-21 04:56:02",
+  "ts": 1797829262.458198,
+  "time_utc": "2026-12-21 05:01:02",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 658.56,
-  "funding_8h": 6.9e-05,
+  "price": 660.6,
+  "funding_8h": -0.000491,
   "oi_usd": 295389927.7452775,
   "oi_delta_1h": 0.23895404679300003,
   "oi_delta_4h": -0.7444297550939305,
   "last_4h_close": 658.76,
-  "last_1h_open": 659.36,
-  "last_1h_close": 658.76,
+  "last_1h_open": 658.77,
+  "last_1h_close": 660.3,
   "walls": [
     {
-      "price": 668.61,
-      "usd": 402548.68548,
+      "price": 670.4,
+      "usd": 404202.9312,
       "side": "ask"
     }
   ],
@@ -26,5 +26,13 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": []
+  "signals": [
+    {
+      "setup": "A",
+      "side": "long",
+      "level": 659,
+      "message": "🟢 ВХОД В ЛОНГ (сетап A — отбой от пола): цена 660.60 у нижней границы, отбойная 1H-свеча 658.77→660.30, фандинг -0.000%. Стоп $645.06, цели вверх к потолку $681.00–684.00",
+      "confirmed": true
+    }
+  ]
 }
