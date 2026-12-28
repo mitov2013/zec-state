@@ -1,13 +1,13 @@
 {
-  "ts": 1798434554.6340702,
-  "time_utc": "2026-12-28 05:09:14",
+  "ts": 1798434934.4301486,
+  "time_utc": "2026-12-28 05:15:34",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 788.23,
+  "price": 787.24,
   "funding_8h": 0.01,
   "oi_usd": 399991386.83387625,
   "oi_delta_1h": -0.7936369885183179,
@@ -17,14 +17,44 @@
   "last_1h_close": 787.84,
   "walls": [
     {
+      "price": 782.45,
+      "usd": 727054.88735,
+      "side": "bid"
+    },
+    {
+      "price": 780.1,
+      "usd": 795523.3571,
+      "side": "bid"
+    },
+    {
       "price": 780.0,
-      "usd": 814252.92,
+      "usd": 827485.6199999999,
       "side": "bid"
     },
     {
       "price": 778.0,
-      "usd": 529821.89,
+      "usd": 520332.624,
       "side": "bid"
+    },
+    {
+      "price": 776.2,
+      "usd": 869627.3130000001,
+      "side": "bid"
+    },
+    {
+      "price": 791.78,
+      "usd": 735375.1763599999,
+      "side": "ask"
+    },
+    {
+      "price": 794.16,
+      "usd": 811067.6664,
+      "side": "ask"
+    },
+    {
+      "price": 798.13,
+      "usd": 893852.92342,
+      "side": "ask"
     }
   ],
   "agg_oi_usd": null,
