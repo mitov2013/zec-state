@@ -1,13 +1,13 @@
 {
-  "ts": 1798438941.7336776,
-  "time_utc": "2026-12-28 06:22:21",
+  "ts": 1798439471.3615563,
+  "time_utc": "2026-12-28 06:31:11",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 783.12,
+  "price": 781.6,
   "funding_8h": 0.01,
   "oi_usd": 397652500.08182716,
   "oi_delta_1h": -0.5847342790459813,
@@ -18,7 +18,7 @@
   "walls": [
     {
       "price": 780.0,
-      "usd": 840507.7200000001,
+      "usd": 820483.56,
       "side": "bid"
     }
   ],
@@ -26,13 +26,5 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": [
-    {
-      "setup": "D",
-      "side": "short",
-      "level": 788,
-      "message": "🔴 ВХОД В ШОРТ (сетап D — отбой от потолка): цена 783.12 у верхней границы, отбойная 1H-свеча, фандинг 0.010%. Стоп $792.73, цель вниз $748.00",
-      "confirmed": true
-    }
-  ]
+  "signals": []
 }
