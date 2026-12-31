@@ -1,54 +1,49 @@
 {
-  "ts": 1798674843.9950006,
-  "time_utc": "2026-12-30 23:54:03",
+  "ts": 1798675296.956467,
+  "time_utc": "2026-12-31 00:01:36",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 972.71,
+  "price": 974.57,
   "funding_8h": 0.01,
-  "oi_usd": 558904330.0219293,
-  "oi_delta_1h": 1.0936314241257648,
-  "oi_delta_4h": 1.80092944394647,
-  "last_4h_close": 952.4,
-  "last_1h_open": 966.25,
-  "last_1h_close": 976.26,
+  "oi_usd": 558847535.96042,
+  "oi_delta_1h": -0.01016167856617307,
+  "oi_delta_4h": 1.8064398652777873,
+  "last_4h_close": 974.33,
+  "last_1h_open": 976.25,
+  "last_1h_close": 974.33,
   "walls": [
     {
-      "price": 966.39,
-      "usd": 377680.67423999996,
+      "price": 969.3,
+      "usd": 668316.8412,
       "side": "bid"
     },
     {
-      "price": 966.16,
-      "usd": 732509.6625600001,
+      "price": 966.07,
+      "usd": 733816.1452300001,
       "side": "bid"
     },
     {
-      "price": 964.33,
-      "usd": 728360.37766,
-      "side": "bid"
-    },
-    {
-      "price": 960.79,
-      "usd": 801394.939,
-      "side": "bid"
-    },
-    {
-      "price": 978.3,
-      "usd": 679595.661,
+      "price": 980.77,
+      "usd": 671330.19961,
       "side": "ask"
     },
     {
-      "price": 980.79,
-      "usd": 663637.8224399999,
+      "price": 983.11,
+      "usd": 745621.1004100001,
       "side": "ask"
     },
     {
       "price": 985.0,
-      "usd": 1006642.4199999999,
+      "usd": 1006811.84,
+      "side": "ask"
+    },
+    {
+      "price": 987.25,
+      "usd": 809851.0475,
       "side": "ask"
     }
   ],
@@ -56,5 +51,13 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": []
+  "signals": [
+    {
+      "setup": "D",
+      "side": "short",
+      "level": 985,
+      "message": "🔴 ВХОД В ШОРТ (сетап D — отбой от потолка): цена 974.57 у верхней границы, отбойная 1H-свеча, фандинг 0.010%. Стоп $990.91, цель вниз $881.00",
+      "confirmed": true
+    }
+  ]
 }
