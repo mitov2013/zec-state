@@ -1,13 +1,13 @@
 {
-  "ts": 1798675731.9813988,
-  "time_utc": "2026-12-31 00:08:51",
+  "ts": 1798676166.5654612,
+  "time_utc": "2026-12-31 00:16:06",
   "bot_version": "1c5c5c1",
   "loop_ok": true,
   "last_error": null,
   "position": {
     "has_position": false
   },
-  "price": 969.93,
+  "price": 971.85,
   "funding_8h": 0.01,
   "oi_usd": 558847535.96042,
   "oi_delta_1h": -0.01016167856617307,
@@ -17,28 +17,28 @@
   "last_1h_close": 974.33,
   "walls": [
     {
-      "price": 964.05,
-      "usd": 663489.09555,
+      "price": 964.92,
+      "usd": 666667.08768,
       "side": "bid"
     },
     {
-      "price": 960.93,
-      "usd": 726211.31634,
+      "price": 961.71,
+      "usd": 728817.49785,
       "side": "bid"
     },
     {
-      "price": 975.9,
-      "usd": 673318.3014,
+      "price": 977.86,
+      "usd": 667856.86708,
       "side": "ask"
     },
     {
-      "price": 978.54,
-      "usd": 718497.8877,
+      "price": 980.53,
+      "usd": 736648.6562799999,
       "side": "ask"
     },
     {
-      "price": 982.1,
-      "usd": 804213.2091,
+      "price": 984.26,
+      "usd": 829108.14342,
       "side": "ask"
     }
   ],
@@ -46,5 +46,13 @@
   "agg_funding_8h": null,
   "long_short_ratio": null,
   "liq_magnets": [],
-  "signals": []
+  "signals": [
+    {
+      "setup": "D",
+      "side": "short",
+      "level": 985,
+      "message": "🔴 ВХОД В ШОРТ (сетап D — отбой от потолка): цена 971.85 у верхней границы, отбойная 1H-свеча, фандинг 0.010%. Стоп $990.91, цель вниз $881.00",
+      "confirmed": true
+    }
+  ]
 }
